@@ -1,0 +1,564 @@
+{
+  "after" : {
+    "free_bytes" : 25298337792,
+    "inactive_bytes" : 9807331328,
+    "low_power" : false,
+    "pressure_level" : 1,
+    "swap_used_bytes" : 0,
+    "thermal" : "nominal"
+  },
+  "before" : {
+    "free_bytes" : 25464012800,
+    "inactive_bytes" : 9809641472,
+    "low_power" : false,
+    "pressure_level" : 1,
+    "swap_used_bytes" : 0,
+    "thermal" : "nominal"
+  },
+  "duration_s" : 30.822866791666684,
+  "hardware" : {
+    "apple7" : true,
+    "architecture" : "arm64",
+    "chip" : "Apple M5 Pro",
+    "cpu_cores" : 15,
+    "gpu" : "Apple M5 Pro",
+    "gpu_cores" : 16,
+    "macos" : "27.2.1",
+    "memory_bytes" : 51539607552,
+    "metal_max_buffer_bytes" : 30150672384,
+    "metal_recommended_working_set_bytes" : 40200896512,
+    "metal_unified" : true,
+    "mps" : true,
+    "translated" : false
+  },
+  "mode" : "standard",
+  "platform_check" : "passed",
+  "results" : {
+    "allocation" : {
+      "allocate_and_touch_ms" : 13.558041666669851,
+      "touched_bytes" : 268435456
+    },
+    "attention_fp32_1024x64" : {
+      "gpu_ms" : [
+        0.35193749999962165,
+        0.37640624999824013,
+        0.37628645833365226,
+        0.37598958333262544,
+        0.26110937499623788,
+        0.14937499999945203,
+        0.14780208333320388,
+        0.086791666667807021,
+        0.083406249999029569,
+        0.080968750005183665,
+        0.078890624997995928,
+        0.07869791666337278,
+        0.078708333333565861,
+        0.078963541668031212,
+        0.079124999999180545
+      ],
+      "median_ms" : 0.086791666667807021,
+      "repeats_per_sample" : 8
+    },
+    "copy" : {
+      "bytes_per_copy" : 134217728,
+      "gpu_ms" : [
+        1.1488854166685769,
+        1.1493229166603669,
+        1.1349687499944139,
+        1.1676249999936772,
+        1.0820312499930651,
+        1.036562500004834,
+        1.0392604166611363,
+        1.0389687499952061,
+        0.97784374999321244,
+        0.98094791665914727,
+        0.97541666666245419,
+        0.98875000000475666,
+        0.99405208332825623,
+        0.9786354166720912,
+        0.97194791666765923
+      ],
+      "median_ms" : 1.036562500004834,
+      "read_plus_write_GB_s" : 258.9669759409087,
+      "repeats_per_sample" : 4
+    },
+    "gemm_fp16_2048" : {
+      "gpu_ms" : [
+        1.4897812500009877,
+        0.66984375000345153,
+        0.66907291666495894,
+        0.66984374999634611,
+        0.66947395833238943,
+        0.66967187500210912,
+        0.66936458333088922,
+        0.66974479166503897,
+        0.67044270833349628,
+        0.66929687499595047,
+        0.66893750000218688,
+        0.66932812499942429,
+        0.66996874999603051,
+        0.66970833333357405,
+        0.67018749999903093
+      ],
+      "median_ms" : 0.66970833333357405,
+      "repeats_per_sample" : 8,
+      "TFLOPS" : 25.652763044599752
+    },
+    "sustained" : [
+      {
+        "elapsed_s" : 1.0101067916667148,
+        "gpu_ms" : 974.37629166660145,
+        "operations" : 1456,
+        "state" : {
+          "free_bytes" : 25341067264,
+          "inactive_bytes" : 9812672512,
+          "low_power" : false,
+          "pressure_level" : 1,
+          "swap_used_bytes" : 0,
+          "thermal" : "nominal"
+        },
+        "wall_TFLOPS" : 24.763612981851502,
+        "window_s" : 1.0101066249999917
+      },
+      {
+        "elapsed_s" : 2.0199927083333478,
+        "gpu_ms" : 974.32770833336235,
+        "operations" : 1456,
+        "state" : {
+          "free_bytes" : 25354092544,
+          "inactive_bytes" : 9812590592,
+          "low_power" : false,
+          "pressure_level" : 1,
+          "swap_used_bytes" : 0,
+          "thermal" : "nominal"
+        },
+        "wall_TFLOPS" : 24.770361784219503,
+        "window_s" : 1.0098314166666569
+      },
+      {
+        "elapsed_s" : 3.0298989583333764,
+        "gpu_ms" : 974.46579166677338,
+        "operations" : 1456,
+        "state" : {
+          "free_bytes" : 25381289984,
+          "inactive_bytes" : 9799729152,
+          "low_power" : false,
+          "pressure_level" : 1,
+          "swap_used_bytes" : 0,
+          "thermal" : "nominal"
+        },
+        "wall_TFLOPS" : 24.769818065444856,
+        "window_s" : 1.0098535833333244
+      },
+      {
+        "elapsed_s" : 4.0398307083333407,
+        "gpu_ms" : 974.52624999999671,
+        "operations" : 1456,
+        "state" : {
+          "free_bytes" : 25393561600,
+          "inactive_bytes" : 9799417856,
+          "low_power" : false,
+          "pressure_level" : 1,
+          "swap_used_bytes" : 0,
+          "thermal" : "nominal"
+        },
+        "wall_TFLOPS" : 24.769172174913994,
+        "window_s" : 1.0098799166666481
+      },
+      {
+        "elapsed_s" : 5.0495059583333841,
+        "gpu_ms" : 974.31966666692915,
+        "operations" : 1456,
+        "state" : {
+          "free_bytes" : 25410748416,
+          "inactive_bytes" : 9797222400,
+          "low_power" : false,
+          "pressure_level" : 1,
+          "swap_used_bytes" : 0,
+          "thermal" : "nominal"
+        },
+        "wall_TFLOPS" : 24.775497629091898,
+        "window_s" : 1.0096220833333405
+      },
+      {
+        "elapsed_s" : 6.0592500833333816,
+        "gpu_ms" : 974.39183333335677,
+        "operations" : 1456,
+        "state" : {
+          "free_bytes" : 25424117760,
+          "inactive_bytes" : 9789849600,
+          "low_power" : false,
+          "pressure_level" : 1,
+          "swap_used_bytes" : 0,
+          "thermal" : "nominal"
+        },
+        "wall_TFLOPS" : 24.773681848230297,
+        "window_s" : 1.0096960833333242
+      },
+      {
+        "elapsed_s" : 7.0692097500000273,
+        "gpu_ms" : 974.42025000020749,
+        "operations" : 1456,
+        "state" : {
+          "free_bytes" : 25436389376,
+          "inactive_bytes" : 9787834368,
+          "low_power" : false,
+          "pressure_level" : 1,
+          "swap_used_bytes" : 0,
+          "thermal" : "nominal"
+        },
+        "wall_TFLOPS" : 24.768470113761989,
+        "window_s" : 1.0099085416666753
+      },
+      {
+        "elapsed_s" : 8.0791871250000327,
+        "gpu_ms" : 974.45120833356214,
+        "operations" : 1456,
+        "state" : {
+          "free_bytes" : 25442222080,
+          "inactive_bytes" : 9787179008,
+          "low_power" : false,
+          "pressure_level" : 1,
+          "swap_used_bytes" : 0,
+          "thermal" : "nominal"
+        },
+        "wall_TFLOPS" : 24.768360771575786,
+        "window_s" : 1.0099129999999832
+      },
+      {
+        "elapsed_s" : 9.0892885000000092,
+        "gpu_ms" : 974.54100000010158,
+        "operations" : 1456,
+        "state" : {
+          "free_bytes" : 25447694336,
+          "inactive_bytes" : 9786523648,
+          "low_power" : false,
+          "pressure_level" : 1,
+          "swap_used_bytes" : 0,
+          "thermal" : "nominal"
+        },
+        "wall_TFLOPS" : 24.764984923432724,
+        "window_s" : 1.0100506666667002
+      },
+      {
+        "elapsed_s" : 10.099117166666701,
+        "gpu_ms" : 974.30270833308441,
+        "operations" : 1456,
+        "state" : {
+          "free_bytes" : 25467830272,
+          "inactive_bytes" : 9786195968,
+          "low_power" : false,
+          "pressure_level" : 1,
+          "swap_used_bytes" : 0,
+          "thermal" : "nominal"
+        },
+        "wall_TFLOPS" : 24.771707897489676,
+        "window_s" : 1.0097765416666675
+      },
+      {
+        "elapsed_s" : 11.108866000000035,
+        "gpu_ms" : 974.25699999985227,
+        "operations" : 1456,
+        "state" : {
+          "free_bytes" : 25468993536,
+          "inactive_bytes" : 9786081280,
+          "low_power" : false,
+          "pressure_level" : 1,
+          "swap_used_bytes" : 0,
+          "thermal" : "nominal"
+        },
+        "wall_TFLOPS" : 24.773592906344529,
+        "window_s" : 1.0096997083333008
+      },
+      {
+        "elapsed_s" : 12.118703416666676,
+        "gpu_ms" : 974.42012499936936,
+        "operations" : 1456,
+        "state" : {
+          "free_bytes" : 25472253952,
+          "inactive_bytes" : 9784786944,
+          "low_power" : false,
+          "pressure_level" : 1,
+          "swap_used_bytes" : 0,
+          "thermal" : "nominal"
+        },
+        "wall_TFLOPS" : 24.771334814235875,
+        "window_s" : 1.0097917500000335
+      },
+      {
+        "elapsed_s" : 13.128473291666694,
+        "gpu_ms" : 974.38050000027943,
+        "operations" : 1456,
+        "state" : {
+          "free_bytes" : 25481871360,
+          "inactive_bytes" : 9781592064,
+          "low_power" : false,
+          "pressure_level" : 1,
+          "swap_used_bytes" : 0,
+          "thermal" : "nominal"
+        },
+        "wall_TFLOPS" : 24.773055179346152,
+        "window_s" : 1.0097216249999974
+      },
+      {
+        "elapsed_s" : 14.138402250000013,
+        "gpu_ms" : 974.30433333323663,
+        "operations" : 1456,
+        "state" : {
+          "free_bytes" : 25482346496,
+          "inactive_bytes" : 9781166080,
+          "low_power" : false,
+          "pressure_level" : 1,
+          "swap_used_bytes" : 0,
+          "thermal" : "nominal"
+        },
+        "wall_TFLOPS" : 24.769198745694762,
+        "window_s" : 1.0098788333333459
+      },
+      {
+        "elapsed_s" : 15.14825483333334,
+        "gpu_ms" : 974.4338333330802,
+        "operations" : 1456,
+        "state" : {
+          "free_bytes" : 25483460608,
+          "inactive_bytes" : 9781149696,
+          "low_power" : false,
+          "pressure_level" : 1,
+          "swap_used_bytes" : 0,
+          "thermal" : "nominal"
+        },
+        "wall_TFLOPS" : 24.77109563800715,
+        "window_s" : 1.0098015000000373
+      },
+      {
+        "elapsed_s" : 16.158024583333372,
+        "gpu_ms" : 974.32566666662979,
+        "operations" : 1456,
+        "state" : {
+          "free_bytes" : 25484574720,
+          "inactive_bytes" : 9781100544,
+          "low_power" : false,
+          "pressure_level" : 1,
+          "swap_used_bytes" : 0,
+          "thermal" : "nominal"
+        },
+        "wall_TFLOPS" : 24.773079713909976,
+        "window_s" : 1.0097206249999999
+      },
+      {
+        "elapsed_s" : 17.16784345833338,
+        "gpu_ms" : 974.40395833336879,
+        "operations" : 1456,
+        "state" : {
+          "free_bytes" : 25484656640,
+          "inactive_bytes" : 9780985856,
+          "low_power" : false,
+          "pressure_level" : 1,
+          "swap_used_bytes" : 0,
+          "thermal" : "nominal"
+        },
+        "wall_TFLOPS" : 24.771856111763963,
+        "window_s" : 1.0097705000000019
+      },
+      {
+        "elapsed_s" : 18.177628833333358,
+        "gpu_ms" : 974.37379166689198,
+        "operations" : 1456,
+        "state" : {
+          "free_bytes" : 25485082624,
+          "inactive_bytes" : 9780969472,
+          "low_power" : false,
+          "pressure_level" : 1,
+          "swap_used_bytes" : 0,
+          "thermal" : "nominal"
+        },
+        "wall_TFLOPS" : 24.772698411386884,
+        "window_s" : 1.0097361666666984
+      },
+      {
+        "elapsed_s" : 19.18809675,
+        "gpu_ms" : 974.20129166675906,
+        "operations" : 1456,
+        "state" : {
+          "free_bytes" : 25373245440,
+          "inactive_bytes" : 9801105408,
+          "low_power" : false,
+          "pressure_level" : 1,
+          "swap_used_bytes" : 0,
+          "thermal" : "nominal"
+        },
+        "wall_TFLOPS" : 24.755931692175178,
+        "window_s" : 1.0104200416666345
+      },
+      {
+        "elapsed_s" : 20.198384375000046,
+        "gpu_ms" : 974.12529166621198,
+        "operations" : 1456,
+        "state" : {
+          "free_bytes" : 25317081088,
+          "inactive_bytes" : 9802301440,
+          "low_power" : false,
+          "pressure_level" : 1,
+          "swap_used_bytes" : 0,
+          "thermal" : "nominal"
+        },
+        "wall_TFLOPS" : 24.760723514331897,
+        "window_s" : 1.0102244999999925
+      },
+      {
+        "elapsed_s" : 21.208904833333349,
+        "gpu_ms" : 974.41720833359113,
+        "operations" : 1456,
+        "state" : {
+          "free_bytes" : 25300713472,
+          "inactive_bytes" : 9803366400,
+          "low_power" : false,
+          "pressure_level" : 1,
+          "swap_used_bytes" : 0,
+          "thermal" : "nominal"
+        },
+        "wall_TFLOPS" : 24.754799610481321,
+        "window_s" : 1.010466249999979
+      },
+      {
+        "elapsed_s" : 22.21936504166672,
+        "gpu_ms" : 974.45008333323813,
+        "operations" : 1456,
+        "state" : {
+          "free_bytes" : 25280413696,
+          "inactive_bytes" : 9808003072,
+          "low_power" : false,
+          "pressure_level" : 1,
+          "swap_used_bytes" : 0,
+          "thermal" : "nominal"
+        },
+        "wall_TFLOPS" : 24.756187930624296,
+        "window_s" : 1.0104095833333417
+      },
+      {
+        "elapsed_s" : 23.230046250000044,
+        "gpu_ms" : 974.62466666644332,
+        "operations" : 1456,
+        "state" : {
+          "free_bytes" : 25278578688,
+          "inactive_bytes" : 9810182144,
+          "low_power" : false,
+          "pressure_level" : 1,
+          "swap_used_bytes" : 0,
+          "thermal" : "nominal"
+        },
+        "wall_TFLOPS" : 24.750732524738027,
+        "window_s" : 1.0106322916666386
+      },
+      {
+        "elapsed_s" : 24.240398708333373,
+        "gpu_ms" : 974.40474999979187,
+        "operations" : 1456,
+        "state" : {
+          "free_bytes" : 25277775872,
+          "inactive_bytes" : 9810313216,
+          "low_power" : false,
+          "pressure_level" : 1,
+          "swap_used_bytes" : 0,
+          "thermal" : "nominal"
+        },
+        "wall_TFLOPS" : 24.759045706077437,
+        "window_s" : 1.0102929583333662
+      },
+      {
+        "elapsed_s" : 25.250301666666701,
+        "gpu_ms" : 974.41166666698109,
+        "operations" : 1456,
+        "state" : {
+          "free_bytes" : 25275400192,
+          "inactive_bytes" : 9810083840,
+          "low_power" : false,
+          "pressure_level" : 1,
+          "swap_used_bytes" : 0,
+          "thermal" : "nominal"
+        },
+        "wall_TFLOPS" : 24.769960125000861,
+        "window_s" : 1.0098477916666866
+      },
+      {
+        "elapsed_s" : 26.259942000000024,
+        "gpu_ms" : 974.3911250001247,
+        "operations" : 1456,
+        "state" : {
+          "free_bytes" : 25276170240,
+          "inactive_bytes" : 9809903616,
+          "low_power" : false,
+          "pressure_level" : 1,
+          "swap_used_bytes" : 0,
+          "thermal" : "nominal"
+        },
+        "wall_TFLOPS" : 24.776308477565948,
+        "window_s" : 1.0095890416666862
+      },
+      {
+        "elapsed_s" : 27.269515166666679,
+        "gpu_ms" : 974.31279166653439,
+        "operations" : 1456,
+        "state" : {
+          "free_bytes" : 25276989440,
+          "inactive_bytes" : 9809690624,
+          "low_power" : false,
+          "pressure_level" : 1,
+          "swap_used_bytes" : 0,
+          "thermal" : "nominal"
+        },
+        "wall_TFLOPS" : 24.777919084330254,
+        "window_s" : 1.0095234166666955
+      },
+      {
+        "elapsed_s" : 28.278976291666709,
+        "gpu_ms" : 974.27458333362438,
+        "operations" : 1456,
+        "state" : {
+          "free_bytes" : 25289687040,
+          "inactive_bytes" : 9808494592,
+          "low_power" : false,
+          "pressure_level" : 1,
+          "swap_used_bytes" : 0,
+          "thermal" : "nominal"
+        },
+        "wall_TFLOPS" : 24.780639695715571,
+        "window_s" : 1.009412583333301
+      },
+      {
+        "elapsed_s" : 29.289057416666708,
+        "gpu_ms" : 974.27191666679391,
+        "operations" : 1456,
+        "state" : {
+          "free_bytes" : 25283952640,
+          "inactive_bytes" : 9808510976,
+          "low_power" : false,
+          "pressure_level" : 1,
+          "swap_used_bytes" : 0,
+          "thermal" : "nominal"
+        },
+        "wall_TFLOPS" : 24.765463044527934,
+        "window_s" : 1.0100311666666357
+      },
+      {
+        "elapsed_s" : 30.2991640416667,
+        "gpu_ms" : 974.47816666618792,
+        "operations" : 1456,
+        "state" : {
+          "free_bytes" : 25289015296,
+          "inactive_bytes" : 9807822848,
+          "low_power" : false,
+          "pressure_level" : 1,
+          "swap_used_bytes" : 0,
+          "thermal" : "nominal"
+        },
+        "wall_TFLOPS" : 24.765028852593012,
+        "window_s" : 1.0100488749999954
+      }
+    ]
+  },
+  "schema" : 1,
+  "started_utc" : "2026-12-29T19:29:01Z",
+  "status" : "completed",
+  "suite" : "lab-metal-v1"
+}
